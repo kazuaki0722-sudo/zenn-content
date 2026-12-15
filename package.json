@@ -1,0 +1,21 @@
+{
+  "name": "zenn-content",
+  "version": "1.0.0",
+  "description": "Zenn articles managed via GitHub deploy",
+  "scripts": {
+    "preview": "zenn preview",
+    "new:article": "zenn new:article"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kazuaki0722-sudo/zenn-content.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kazuaki0722-sudo/zenn-content/issues"
+  },
+  "homepage": "https://github.com/kazuaki0722-sudo/zenn-content#readme",
+  "dependencies": {
+    "zenn-cli": "^0.5.20"
+  },
+  "private": true
+}
