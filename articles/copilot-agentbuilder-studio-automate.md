@@ -1,5 +1,5 @@
 ---
-title: "Copilot・Agent Builder・Copilot Studio・Power Automateの使い分け（ライセンス整理と判断フロー付き）"
+title: "Copilot・Agent Builder・Copilot Studio・Power Automateの使い分けとライセンス整理"
 emoji: "🧩"
 type: "tech"
 topics: ["copilot", "copilotstudio", "powerautomate", "AIエージェント", "AIガバナンス"]
