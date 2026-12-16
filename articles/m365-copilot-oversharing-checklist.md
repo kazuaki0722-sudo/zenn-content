@@ -3,7 +3,7 @@ title: "Microsoft 365 Copilot導入前の過剰共有チェック20項目と、P
 emoji: "🔍"
 type: "tech"
 topics: ["microsoft365", "copilot", "sharepoint", "powershell", "情シス"]
-published: false
+published: true
 ---
 
 ## この記事で分かること

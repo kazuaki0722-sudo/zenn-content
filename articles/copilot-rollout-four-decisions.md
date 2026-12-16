@@ -3,7 +3,8 @@ title: "Copilotとエージェントを社内展開する前に情シスが決�
 emoji: "🧭"
 type: "tech"
 topics: ["copilot", "copilotstudio", "powerplatform", "情シス", "AIガバナンス"]
-published: false
+published: true
+published_at: 2026-12-17 08:00
 ---
 
 ## この記事で分かること

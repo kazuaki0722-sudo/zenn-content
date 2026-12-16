@@ -3,7 +3,8 @@ title: "Copilot・Agent Builder・Copilot Studio・Power Automateの使い分け
 emoji: "🧩"
 type: "tech"
 topics: ["copilot", "copilotstudio", "powerautomate", "AIエージェント", "AIガバナンス"]
-published: false
+published: true
+published_at: 2026-12-18 08:00
 ---
 
 ## 結論
