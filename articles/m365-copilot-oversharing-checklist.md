@@ -227,3 +227,4 @@ noteでは、Copilot の社内展開や AI ガバナンスについて、総務�
 - 関連：[AIツール台帳の項目と記入例](https://note.com/just_hebe4270/n/nf39fd036b58f)
 - 関連：[生成AI利用規程のひな形](https://note.com/just_hebe4270/n/n942dd45a6071)
 - noteのトップ：[https://note.com/just_hebe4270](https://note.com/just_hebe4270)
+
