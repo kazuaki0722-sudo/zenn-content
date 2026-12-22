@@ -131,3 +131,4 @@ SCS評価制度の★3と★4の違いは、noteの記事で整理していま�
 - IPA「SCS評価制度 料金設定のお知らせ」（2026年9月18日）：https://www.ipa.go.jp/security/scs/rcu1hd00000075om-att/pricelist.pdf
 - IPA プレス発表「SCS評価制度の評価用ガイド等を公開」（2026年10月28日）：https://www.ipa.go.jp/pressrelease/2026/press20261028.html
 - 経済産業省「サプライチェーン強化に向けたセキュリティ対策評価制度」：https://www.meti.go.jp/policy/netsecurity/scs.html
+
