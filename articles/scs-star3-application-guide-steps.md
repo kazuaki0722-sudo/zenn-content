@@ -198,3 +198,4 @@ SCS評価制度の★3と★4の違いは、noteの記事で整理していま�
 - IPA「基本規程」（SCS-100）：https://www.ipa.go.jp/security/scs/rqr7mi000000ggsi-att/SCS-100.pdf
 - IPA「よくある質問」（SCS評価制度）：https://www.ipa.go.jp/security/scs/faq.html
 - デジタル庁「GビズID」：https://gbiz-id.go.jp/top/
+

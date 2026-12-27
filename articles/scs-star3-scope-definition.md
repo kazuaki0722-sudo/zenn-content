@@ -176,3 +176,4 @@ SCS評価制度の★3と★4の違いは、noteの記事で整理していま�
 - IPA「★3・★4 自己評価等ガイド」（SCS-410 Ver.1.0.1、第2章・第3章）：https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410-self-assess-guide-v1.0.1.pdf
 - IPA「要求事項・評価基準及び評価用ガイド類」（アセスメントシートの掲載ページ）：https://www.ipa.go.jp/security/scs/requirements-criteria.html
 - IPA「SCS評価制度の詳細情報」：https://www.ipa.go.jp/security/scs/details.html
+
